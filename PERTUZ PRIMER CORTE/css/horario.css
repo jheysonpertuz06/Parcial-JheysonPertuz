@@ -1,0 +1,90 @@
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+caption {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: green;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+.hora {
+    background-color: violet;
+    font-weight: bold;
+}
+
+.informatica {
+    background-color: cyan;
+}
+
+.biologia {
+    background-color: #4c72ff;
+    color: white;
+}
+
+.matematicas {
+    background-color: #2e8b57;
+    color: white;
+}
+
+.especialidad {
+    background-color: gray;
+    color: white;
+}
+
+.sociales {
+    background-color: #66ff33;
+}
+
+.religion {
+    background-color: #808000;
+    color: white;
+}
+
+.espanol {
+    background-color: #ff6666;
+    color: white;
+}
+
+.ingles {
+    background-color: #ff3300;
+    color: white;
+}
+
+.musica {
+    background-color: #00ff66;
+}
+
+.trigonometria {
+    background-color: #ff0000;
+    color: white;
+}
+
+.taller {
+    background-color: #666666;
+    color: white;
+}
+
+.deportes {
+    background-color: #00ccff;
+}
+
+.descanso {
+    background-color: yellow;
+    font-weight: bold;
+}
+
+.salida {
+    background-color: black;
+    color: white;
+    font-weight: bold;
+}
